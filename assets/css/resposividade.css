@@ -1,0 +1,52 @@
+/*responsividade para tamanho smart fone*/
+@media (max-width:625px) {
+
+    section.hero {
+        height: auto;
+    }
+
+    nav ul {
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 30%;
+        height: 100vh;
+        padding: 10px;
+        background-color: blue;
+    }
+
+    .step-circle {
+        flex-direction: column;
+    }
+
+    .produt-coffee {
+        height: auto !important;
+    }
+
+    .cards {
+        flex-direction: column;
+
+
+    }
+
+    nav .div-menu {
+        display: flex;
+    }
+
+    .c-drink {
+        display: block;
+        align-items: center;
+
+        .drink1 img {
+            width: 300px;
+            height: 151px;
+        }
+    }
+
+    .step-circles {
+        flex-direction: column;
+    }
+
+}
+
